@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/styleruta.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div>
+   
+            <h1 class="centrar-texto">MI RUTA PERSONAL</h1>
+            <p class="header_descripcion centrar-texto">"Siguiendo el llamado horizonte"</p>
+        </header>
+        <div class="contenedor-formularios">
+            <!-- Primer formulario -->
+            <form class="formulario">
+                <div class="campo">
+                    <h2>LISTA DE DESEOS</h2>
+                    <label for="municipio">Municipio</label>
+                    <select id="municipios" onchange="filtrarActividades()">
+                         <option value="vega">La Vega</option>
+                        <option value="villeta">Villeta</option>
+                        <option value="nocaima">Nocaima</option>
+                        <option value="san francisco">San Francisco</option>
+                        <option value="vergara">Vergara</option>
+                        <option value="nimaima">Nimaima</option>
+                        <option value="sasaima">Sasaima</option>
+                        <option value="utica">Utica</option>
+                        <option value="guaduas">Guaduas</option>
+                        <option value="alban">Alban</option>
+                        <option value="supata">Supata</option>
+                        <option value="quebradanegra">Quebradanegra</option>
+                    </select>
+                </div>
+                <div class="campo">
+                    <p>¿Qué planes quieres hacer?</p>
+                    <select id="actividades">
+                        <option value="Canoppy">Cannopy</option>
+                        <option value="Torrentismo">Torrentismo</option>
+                        <option value="Rafting">Rafting</option>
+                        <option value="Senderismo">Senderismo</option>
+                        <option value="Piscina">Piscina</option>
+                        <option value="Rio">Rio</option>
+                        <option value="Canotaje">Canotaje</option>
+                        <option value="Comida">Comida</option>
+                        <option value="Miradores">Miradores</option>
+                    </select>
+                </div>
+        
+                <div class="campo">
+                    <label for="comentarios">¿Qué te han contado de este lugar?</label>
+                    <input type="text" id="comentarios" name="comentarios" placeholder="Ingresa aquí los comentarios...">
+                </div>
+                <div class="campo">
+                    <button type="submit" class="boton-guardar">Guardar</button>
+                </div>
+            </form>
+        </div>
+        
+        <div class="contenedor-formularios"> <!-- Contenedor del segundo formulario -->
+            <!-- Segundo formulario -->
+            <form class="formulario">
+                <div class="campo">
+                    <h2>VIAJES POR HACER</h2>
+                </div>
+        
+                <div class="campo">
+                    <input class="vista" type="text" id="comentarios" name="comentarios" placeholder="...">
+                </div>
+                <div class="campo">
+                    <button type="submit" class="Ver todos">Ver todos</button>
+                </div>
+            </form>
+        </div>
+        
+        <div class="contenedor-formularios-2"> <!-- Contenedor del tercer formulario con estilos diferentes -->
+            <!-- Tercer formulario -->
+            <form class="formulario">
+                <div class="campo">
+                    <h2>MI RECORRIDO</h2>
+                </div>
+        
+                <div class="campo">
+                    <input class="vista" type="text" id="comentarios" name="comentarios" placeholder="...">
+                </div>
+                <div class="campo">
+                    <button type="submit" class="Ver todos">Ver todos</button>
+                </div>
+            </form>
+        </div>
+        
+            
+           
+
+    
+        
+  </div>
+  <script src="./funciones.js"></script>
+</body>
+</html>
